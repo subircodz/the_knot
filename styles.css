@@ -123,3 +123,12 @@ img{height:auto}
  .review-card>.review-stars{margin-top:15px}
  .review-card>p{margin-top:11px}
 }
+
+
+/* Keep the floating WhatsApp shortcut clear of the footer on all screens */
+.whatsapp-float{transition:opacity .2s ease,transform .2s ease,box-shadow .2s ease}
+.whatsapp-float.is-footer-visible{opacity:0;visibility:hidden;pointer-events:none;transform:translateY(8px)}
+@media(max-width:620px){
+ .site-footer{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+ .footer-right{max-width:100%;overflow-wrap:anywhere}
+}
