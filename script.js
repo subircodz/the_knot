@@ -72,7 +72,8 @@ if (orderForm) {
       "Please confirm availability, final price, delivery charges and payment options. Thank you!"
     ];
     const url = "https://wa.me/916001995451?text=" + encodeURIComponent(lines.join("\n"));
-    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    const opened = window.open(url, "_blank");
+    if (opened) opened.opener = null;
     const feedback = document.querySelector("#order-feedback");
     if (feedback) feedback.textContent = opened ? "Your order request is ready in WhatsApp. Review it and tap Send." : "WhatsApp could not open automatically. Please allow pop-ups or use the WhatsApp button to contact us.";
   });
