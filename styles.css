@@ -132,3 +132,30 @@ img{height:auto}
  .site-footer{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
  .footer-right{max-width:100%;overflow-wrap:anywhere}
 }
+
+
+/* WhatsApp order request form */
+.order-section{padding:96px 10%;display:grid;grid-template-columns:.85fr 1fr;gap:9%;align-items:start;background:#f1e5dd}
+.order-intro{position:sticky;top:35px}
+.order-intro h2{margin:0;font:500 clamp(43px,4.6vw,61px)/1.08 var(--serif);letter-spacing:-.055em}
+.order-intro h2 em{color:var(--rose);font-weight:500}
+.order-intro>p:not(.eyebrow){max-width:390px;color:var(--muted);font-size:12px;line-height:2}
+.order-promise{display:flex;gap:13px;align-items:flex-start;margin-top:35px;padding-top:20px;border-top:1px solid #d9c9c0}
+.order-promise>span{color:var(--rose);font-size:19px}
+.order-promise strong,.order-promise small{display:block}
+.order-promise strong{font:16px var(--serif)}
+.order-promise small{max-width:310px;margin-top:7px;color:var(--muted);font-size:10px;line-height:1.8}
+.order-form{padding:34px;background:var(--paper);box-shadow:0 14px 40px #59463b0c}
+.order-form-heading{display:flex;justify-content:space-between;gap:15px;padding-bottom:18px;margin-bottom:23px;border-bottom:1px solid var(--line);color:var(--rose);font-size:8px;letter-spacing:.15em}
+.order-form-heading b{color:var(--ink)}
+.order-form label{display:block;margin:15px 0 7px;font-size:10px;font-weight:600;color:var(--ink)}
+.order-form input,.order-form select,.order-form textarea{width:100%;min-height:44px;padding:11px 12px;border:1px solid #e6dcd5;border-radius:0;background:#fff;color:var(--ink);font:12px var(--sans);outline-offset:2px}
+.order-form textarea{resize:vertical;min-height:82px}
+.order-form input:focus,.order-form select:focus,.order-form textarea:focus{outline:2px solid #c9978d;border-color:transparent}
+.order-form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.order-form-divider{margin:26px 0 9px;padding-top:17px;border-top:1px solid var(--line);color:var(--rose);font-size:8px;font-weight:700;letter-spacing:.18em}
+.order-submit{width:100%;margin-top:23px;border:0;cursor:pointer;font-family:var(--sans)}
+.order-note,.order-feedback{font-size:9px;line-height:1.7;color:var(--muted)}
+.order-feedback{color:#42664c;font-weight:600}
+@media(max-width:760px){.order-section{grid-template-columns:1fr;gap:28px;padding:70px 7%}.order-intro{position:static}.order-intro h2{font-size:46px}.order-promise{margin-top:23px}}
+@media(max-width:420px){.order-form{padding:24px 18px}.order-form-row{grid-template-columns:1fr;gap:0}.order-submit{gap:10px;font-size:9px}}
