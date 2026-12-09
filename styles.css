@@ -104,3 +104,22 @@ img{height:auto}
  .reviews-invitation{margin-top:18px}
 }
 @media(min-width:621px) and (max-width:760px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Photo-led sample review cards */
+.review-card{padding:0;overflow:hidden}
+.review-order-photo{position:relative;height:150px;overflow:hidden;background:#eadbd2}
+.review-order-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.review-card:hover .review-order-photo img{transform:scale(1.035)}
+.review-order-photo span{position:absolute;left:10px;bottom:10px;padding:6px 8px;background:#fffdfaE8;color:#76534c;font-size:6px;font-weight:700;letter-spacing:.13em}
+.review-card>.review-stars,.review-card>p,.review-card>.review-person{margin-left:17px;margin-right:17px}
+.review-card>.review-stars{margin-top:17px}
+.review-card>p{margin-top:12px;margin-bottom:18px}
+.review-person{margin-top:auto;margin-bottom:15px}
+.review-avatar-photo{object-fit:cover;border:2px solid #f0ded6}
+.review-card .sample-label{top:auto;right:17px;bottom:25px}
+@media(max-width:620px){
+ .review-order-photo{height:190px}
+ .review-card>.review-stars{margin-top:15px}
+ .review-card>p{margin-top:11px}
+}
