@@ -27,3 +27,19 @@ if (menuButton && navigation) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+
+
+// Hide the floating WhatsApp shortcut while the footer is on screen.
+// This prevents it from covering the copyright and ownership details on phones.
+const floatingWhatsApp = document.querySelector(".whatsapp-float");
+const siteFooter = document.querySelector(".site-footer");
+
+if (floatingWhatsApp && siteFooter && "IntersectionObserver" in window) {
+  const footerObserver = new IntersectionObserver(
+    ([entry]) => {
+      floatingWhatsApp.classList.toggle("is-footer-visible", entry.isIntersecting);
+    },
+    { threshold: 0.08 }
+  );
+  footerObserver.observe(siteFooter);
+}
