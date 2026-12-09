@@ -78,3 +78,28 @@ if (orderForm) {
     if (feedback) feedback.textContent = opened ? "Your order request is ready in WhatsApp. Review it and tap Send." : "WhatsApp could not open automatically. Please allow pop-ups or use the WhatsApp button to contact us.";
   });
 }
+
+
+// Contact enquiry: send the customer's details to the business WhatsApp.
+// The visitor reviews and sends the pre-filled message in WhatsApp.
+const contactQueryForm = document.querySelector("#contact-query-form");
+if (contactQueryForm) {
+  contactQueryForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!contactQueryForm.reportValidity()) return;
+    const data = new FormData(contactQueryForm);
+    const value = (key) => String(data.get(key) || "").trim();
+    const message = [
+      "Hi The Cozy Knot & Co.! I have an enquiry.",
+      "",
+      "CUSTOMER ENQUIRY",
+      "Name: " + value("name"),
+      "Customer WhatsApp: " + value("phone"),
+      "Interested in: " + value("topic"),
+      "Message: " + (value("message") || "No extra details"),
+      "",
+      "Please contact me when convenient. Thank you!"
+    ].join("\n");
+    window.location.href = "https://wa.me/916001995451?text=" + encodeURIComponent(message);
+  });
+}
