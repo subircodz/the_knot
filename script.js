@@ -43,3 +43,37 @@ if (floatingWhatsApp && siteFooter && "IntersectionObserver" in window) {
   );
   footerObserver.observe(siteFooter);
 }
+
+
+// WhatsApp order-request checkout. Prices and payment are confirmed by the shop.
+const orderForm = document.querySelector("#online-order-form");
+if (orderForm) {
+  orderForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!orderForm.reportValidity()) return;
+    const data = new FormData(orderForm);
+    const value = (key) => String(data.get(key) || "").trim();
+    const lines = [
+      "Hi The Cozy Knot & Co.! I'd like to place an order request.",
+      "",
+      "PRODUCT DETAILS",
+      "Category: " + value("category"),
+      "Product / design: " + value("item"),
+      "Quantity: " + value("quantity"),
+      "Needed by: " + (value("neededBy") || "Flexible"),
+      "Personalisation: " + (value("custom") || "Not specified"),
+      "",
+      "CUSTOMER DETAILS",
+      "Name: " + value("customer"),
+      "WhatsApp: " + value("phone"),
+      "Delivery address: " + value("address"),
+      "PIN code: " + value("pincode"),
+      "",
+      "Please confirm availability, final price, delivery charges and payment options. Thank you!"
+    ];
+    const url = "https://wa.me/916001995451?text=" + encodeURIComponent(lines.join("\n"));
+    const opened = window.open(url, "_blank", "noopener,noreferrer");
+    const feedback = document.querySelector("#order-feedback");
+    if (feedback) feedback.textContent = opened ? "Your order request is ready in WhatsApp. Review it and tap Send." : "WhatsApp could not open automatically. Please allow pop-ups or use the WhatsApp button to contact us.";
+  });
+}
