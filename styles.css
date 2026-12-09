@@ -159,3 +159,13 @@ img{height:auto}
 .order-feedback{color:#42664c;font-weight:600}
 @media(max-width:760px){.order-section{grid-template-columns:1fr;gap:28px;padding:70px 7%}.order-intro{position:static}.order-intro h2{font-size:46px}.order-promise{margin-top:23px}}
 @media(max-width:420px){.order-form{padding:24px 18px}.order-form-row{grid-template-columns:1fr;gap:0}.order-submit{gap:10px;font-size:9px}}
+
+
+/* Compact contact enquiry form */
+.contact-query-form{margin-top:22px;text-align:left}
+.contact-query-form label{display:block;margin:13px 0 6px;color:var(--ink);font-size:10px;font-weight:600}
+.contact-query-form input,.contact-query-form select,.contact-query-form textarea{display:block;width:100%;min-height:43px;padding:10px 12px;border:1px solid #e6dcd5;border-radius:0;background:#fff;color:var(--ink);font:12px var(--sans)}
+.contact-query-form textarea{min-height:78px;resize:vertical}
+.contact-query-form input:focus,.contact-query-form select:focus,.contact-query-form textarea:focus{outline:2px solid #c9978d;outline-offset:2px}
+.contact-query-form .order-submit{margin-top:17px}
+.contact-card{height:auto}
