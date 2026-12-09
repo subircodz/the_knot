@@ -160,7 +160,24 @@
 
     <section class="contact-section" id="contact">
       <div class="contact-intro"><p class="eyebrow">GOT A LITTLE SOMETHING IN MIND?</p><h2>Tell us what<br>we're <em>celebrating.</em></h2><p>Looking for a personalised keyring, a meaningful keepsake or a thoughtful gift? Tell us what you have in mind.</p></div>
-      <div class="contact-card"><span class="contact-flower" aria-hidden="true">✳</span><small>LET'S START WITH HELLO</small><h3>Something lovely<br>starts here.</h3><p>For personalised gifts, keyrings, bulk orders and custom requests, get in touch with our team.</p><p class="contact-pending">Prefer a quick chat? Message us on WhatsApp for custom orders and bulk enquiries.</p></div>
+      <div class="contact-card"><span class="contact-flower" aria-hidden="true">✳</span><small>LET'S START WITH HELLO</small><h3>Have a little<br>question?</h3><p>Tell us what you're looking for. We'll receive your enquiry on WhatsApp and get back to you personally.</p>
+        <form class="contact-query-form" id="contact-query-form">
+          <label for="query-name">Your name</label>
+          <input id="query-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your name" required>
+          <label for="query-phone">Your WhatsApp number</label>
+          <input id="query-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[+]?[0-9 ()-]{10,18}" placeholder="Your mobile number" required>
+          <label for="query-topic">What is your enquiry about?</label>
+          <select id="query-topic" name="topic" required>
+            <option value="">Choose one</option>
+            <option>Personalised keyrings</option><option>Photo keyrings &amp; charms</option><option>Gifts &amp; keepsakes</option><option>Bulk / corporate orders</option><option>Custom request</option><option>Something else</option>
+          </select>
+          <label for="query-message">Your message</label>
+          <textarea id="query-message" name="message" rows="3" maxlength="500" placeholder="Tell us a little more (optional)"></textarea>
+          <button class="button button-dark order-submit" type="submit">Send enquiry on WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="order-note">Your WhatsApp will open with the enquiry ready to send. We'll receive it after you tap Send.</p>
+          <p class="order-feedback" id="query-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
     </section>
   </main>
 
