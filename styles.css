@@ -169,3 +169,19 @@ img{height:auto}
 .contact-query-form input:focus,.contact-query-form select:focus,.contact-query-form textarea:focus{outline:2px solid #c9978d;outline-offset:2px}
 .contact-query-form .order-submit{margin-top:17px}
 .contact-card{height:auto}
+
+
+/* Brand expansion: gifts, hampers and handmade accessories */
+.social-section{display:grid;grid-template-columns:1fr .8fr;gap:10%;align-items:center;background:#f8f3ee}
+.social-copy h2{margin:0;font:500 clamp(43px,4.6vw,61px)/1.08 var(--serif);letter-spacing:-.055em}
+.social-copy h2 em{color:var(--rose);font-weight:500}
+.social-copy>p:not(.eyebrow){max-width:420px;margin:20px 0 25px;color:var(--muted);font-size:12px;line-height:2}
+.social-note{min-height:250px;padding:42px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#efe2da;border:1px solid #e5d5cc}
+.social-mark{color:var(--rose);font-size:34px}
+.social-note strong{margin-top:16px;color:var(--ink);font:500 clamp(24px,3vw,35px) var(--serif)}
+.social-note small{margin-top:10px;color:#8d746b;font-size:8px;letter-spacing:.16em}
+.social-location{margin-top:27px;padding-top:17px;border-top:1px solid #d9c9c0;color:#8d746b;font-size:7px;letter-spacing:.15em}
+.instagram-contact-link{display:inline-block;margin-top:13px;color:var(--rose-deep);font-size:10px;font-weight:700;text-decoration:none}
+.instagram-contact-link:hover{text-decoration:underline;text-underline-offset:4px}
+.header-cta{white-space:nowrap}
+@media(max-width:760px){.social-section{grid-template-columns:1fr;gap:28px;padding:70px 7%}.social-note{min-height:210px;padding:32px 20px}}
