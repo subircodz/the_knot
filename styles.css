@@ -185,3 +185,9 @@ img{height:auto}
 .instagram-contact-link:hover{text-decoration:underline;text-underline-offset:4px}
 .header-cta{white-space:nowrap}
 @media(max-width:760px){.social-section{grid-template-columns:1fr;gap:28px;padding:70px 7%}.social-note{min-height:210px;padding:32px 20px}}
+
+
+/* Visible developer credit in the footer */
+.footer-credit{display:block;margin-top:5px;color:#f4e8df;font-size:9px;font-weight:500;letter-spacing:.04em;text-transform:none}
+.footer-credit strong{color:#fff;font-weight:700}
+@media(max-width:620px){.footer-credit{font-size:10px}}
